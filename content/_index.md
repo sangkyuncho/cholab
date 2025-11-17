@@ -9,7 +9,7 @@ sections:
     content:
       slides:
       - title: Welcome to the group
-        content: We are a team of scientists & engineers that studies how our cells interact with each other and with their physical microenvironment, particularly in the context of **fibrosis**---'scarring' of tissue that contributes to a vast range of human diseases.
+        content: We are an multidisciplinary team of scientists & engineers interested in how our cells interact with each other and with their physical microenvironment, particularly in the context of **fibrosis**---'scarring' of tissue that contributes to a vast range of human diseases.
         align: left
         background:
           image:
@@ -19,7 +19,7 @@ sections:
           position: right
           color: '#666'
       - title: Systems mechanobiology & <br>regenerative engineering
-        content: We take a **systems approach** to investigate mechanisms that drive fibrotic remodeling and tissue regeneration by integrating (i) molecular biology, (ii) tissue and biomaterials engineering, and (iii) data science.
+        content: We take a **systems approach** to investigate mechanisms that drive fibrotic remodeling and tissue regeneration by integrating (i) cell & molecular biology, (ii) organoid and biomaterials engineering, and (iii) data science.
         align: left
         background:
           image:

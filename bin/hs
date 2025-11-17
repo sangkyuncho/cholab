@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Global hs wrapper that calls the repo-local serve-local helper.
+exec /workspaces/cholab/scripts/serve-local.sh "$@"

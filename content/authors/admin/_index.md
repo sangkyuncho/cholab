@@ -11,7 +11,7 @@ superuser: true
 
 
 # Role/position
-role: Assistant Professor of Chemical & Biomolecular Engineering, and Biomedical Engineering (secondary)
+role: Assistant Professor of Chemical & Biomolecular Engineering, and Biomedical Engineering
 
 # Organizations/Affiliations
 organizations:

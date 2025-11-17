@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Shortcut to run Hugo preview with working images.
+# Usage: bin/hsi [bind] [port] [-- <extra hugo flags>]
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/scripts"
+exec "${SCRIPT_DIR}/serve-local-with-images.sh" "$@"

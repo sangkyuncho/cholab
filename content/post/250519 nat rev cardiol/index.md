@@ -1,5 +1,5 @@
 ---
-title: Our paper was highlighted in Nature Reviews Cardiology
+title: Paper highlighted in Nature Reviews Cardiology
 date: 2025-05-19
 image:
   focal_point: 'top'

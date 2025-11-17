@@ -1,5 +1,5 @@
 ---
-title: The Cho Lab officially launched at Johns Hopkins!
+title: The Cho Lab officially launches at Johns Hopkins University
 date: 2025-08-25
 image:
   focal_point: 'top'

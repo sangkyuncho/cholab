@@ -15,7 +15,7 @@ sections:
           - Principal Investigator
           - Postdoctoral Fellows
           - Graduate Students
-          - Undergraduate Research Assistants
+          - Undergraduate Students
           - Alumni
       sort_by: Params.last_name
       sort_ascending: true
