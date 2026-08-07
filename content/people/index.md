@@ -17,7 +17,7 @@ sections:
           align: center
           background:
             image:
-              filename: Lab photo_extended3.jpg
+              filename: slide1.jpg
               filters:
                 brightness: 1
             position: center bottom
