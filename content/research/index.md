@@ -20,8 +20,8 @@ sections:
           color: '#666'
     design:
       # Slide height is automatic unless you force a specific height (e.g. '400px')
+      slide_height: "23vh"
       is_fullscreen: false
-      slide_height: "25vh"
       # Automatically transition through slides?
       loop: false
       # Duration of transition between slides (in ms)
@@ -93,11 +93,12 @@ sections:
       text: |
         <div class="video-embed">
           <iframe
-            src="https://www.youtube-nocookie.com/embed/JvKEGdhMNB0?rel=0&modestbranding=1"
-            title="YouTube video"
+            src="https://www.youtube.com/embed/JvKEGdhMNB0?rel=0&modestbranding=1"
+            title="Selective Inhibition of Matrix Mechanosensing in Stromal Cells Attenuates Cardiovascular Fibrosis"
             loading="lazy"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen
           ></iframe>
         </div>

@@ -8,7 +8,7 @@ sections:
   - block: slider
     content:
       slides:
-      - title: Welcome to the group
+      - title: Welcome
         content: We are an multidisciplinary team of scientists & engineers interested in how our cells interact with each other and with their physical microenvironment, particularly in the context of **fibrosis**---'scarring' of tissue that contributes to a vast range of human diseases.
         align: left
         background:
@@ -46,11 +46,11 @@ sections:
     design:
       # Slide height is automatic unless you force a specific height (e.g. '400px')
       is_fullscreen: false
-      slide_height: "84vh"
+      slide_height: "70vh"
       # Automatically transition through slides?
       loop: true
       # Duration of transition between slides (in ms)
-      interval: 7000
+      interval: 5000
 
   - block: collection
     id: pubs-list
@@ -68,7 +68,7 @@ sections:
       view: citation   # shows venue/journal
       columns: "1"
       spacing:
-        padding: ['60px','0','40px','0']   # tighter top/bottom padding
+        padding: ['50px','0','30px','0']   # tighter top/bottom padding
 
       
   - block: collection
@@ -86,7 +86,7 @@ sections:
       view: compact
       columns: "1"
       spacing:
-        padding: ['50px','0','40px','0']   # tighter top/bottom padding
+        padding: ['40px','0','30px','0']   # tighter top/bottom padding
       background:
         color: "transparent"
       css_style: "background-color: transparent;"

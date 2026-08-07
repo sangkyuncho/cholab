@@ -3,5 +3,15 @@ set -euo pipefail
 # Shortcut to run Hugo preview with working images.
 # Usage: bin/hsi [bind] [port] [-- <extra hugo flags>]
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/scripts"
-exec "${SCRIPT_DIR}/serve-local-with-images.sh" "$@"
+SCRIPT_PATH="${BASH_SOURCE[0]}"
+while [ -L "$SCRIPT_PATH" ]; do
+  SCRIPT_DIR="$(cd -P "$(dirname "$SCRIPT_PATH")" && pwd)"
+  SCRIPT_PATH="$(readlink "$SCRIPT_PATH")"
+  if [ "${SCRIPT_PATH#/}" = "$SCRIPT_PATH" ]; then
+    SCRIPT_PATH="$SCRIPT_DIR/$SCRIPT_PATH"
+  fi
+done
+SCRIPT_DIR="$(cd -P "$(dirname "$SCRIPT_PATH")" && pwd)"
+ROOT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+exec "$ROOT_DIR/scripts/serve-local-with-images.sh" "$@"

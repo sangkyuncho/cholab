@@ -1,3 +1,8 @@
+/* Make the site text slightly smaller overall */
+html, body {
+  font-size: 16px;
+}
+
 /* Reduce any overlay effect in sliders/hero blocks */
 .wg-slider .carousel-item::before,
 .home-section .bg-overlay,
