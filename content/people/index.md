@@ -6,6 +6,26 @@ type: landing
 
 
 sections:   
+  - block: slider
+    id: banner
+    content:
+      interval: 0
+      loop: false
+      slides:
+        - title: ""
+          content: ""
+          align: center
+          background:
+            image:
+              filename: Lab photo_extended3.jpg
+              filters:
+                brightness: 1
+            position: center bottom
+            size: cover
+    design:
+      is_fullscreen: false
+      slide_height: "45vh"
+      
   - block: people
     content:
       title: 
