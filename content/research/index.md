@@ -20,7 +20,6 @@ sections:
           color: '#666'
     design:
       # Slide height is automatic unless you force a specific height (e.g. '400px')
-      slide_height: ''
       is_fullscreen: false
       slide_height: "25vh"
       # Automatically transition through slides?
