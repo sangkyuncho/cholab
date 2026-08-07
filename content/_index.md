@@ -45,7 +45,6 @@ sections:
           url: ../research/
     design:
       # Slide height is automatic unless you force a specific height (e.g. '400px')
-      slide_height: ''
       is_fullscreen: false
       slide_height: "84vh"
       # Automatically transition through slides?
