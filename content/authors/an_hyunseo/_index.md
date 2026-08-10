@@ -16,6 +16,9 @@ superuser: false
 # Role/position
 role: Undergraduate student
 
+# Order in which this author appears (e.g., 10 = PhD student, 20 = MS student, etc.)
+order: 10
+
 # Organizations/Affiliations
 organizations:
   - name: Johns Hopkins University
@@ -25,7 +28,10 @@ organizations:
 bio: 
 
 interests:
-  - 
+  - Cell and tissue engineering
+  - Stem cells & regenerative medicine
+  - Biomaterials & bioprinting
+  - Computational medicine
 
 education:
   courses:
@@ -55,7 +61,7 @@ social:
     link: 
   - icon: linkedin
     icon_pack: fab
-    link: 
+    link: 'https://www.linkedin.com/in/hyunseo-an-b8a756369/'
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 # - icon: cv
@@ -71,5 +77,7 @@ user_groups:
   - Undergraduate Students
 ---
 
+**Hyunseo** is an undergraduate student in the Department of Biomedical Engineering. On campus, she is involved in BME Design Team, Volunteers for Medical Engineering, and the Math Acceleration Tutoring with Hopkins (MATH) program.
 
+Hyunseo was born in Seoul, South Korea, but was raised in Tokyo and Yokohama, Japan, for 11 years. Outside of academics, you can find her playing and listening to classical music and jazz, baking, or learning new languages.
 

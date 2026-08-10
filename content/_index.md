@@ -29,7 +29,7 @@ sections:
           position: center
           color: '#555'
       - title: Our mission
-        content: Our long-term goal is to develop new **precision therapies** for treating fibrosis-associated diseases and conditions, which span cardiovascular disease, cancer, and aging.
+        content: Our long-term goal is to develop new **precision therapies** for treating fibrosis-associated diseases, which span cardiovascular disease, cancer, and aging.
         align: right
         background:
           image:
@@ -46,7 +46,7 @@ sections:
     design:
       # Slide height is automatic unless you force a specific height (e.g. '400px')
       is_fullscreen: false
-      slide_height: "70vh"
+      slide_height: "60vh"
       # Automatically transition through slides?
       loop: true
       # Duration of transition between slides (in ms)

@@ -16,6 +16,9 @@ superuser: false
 # Role/position
 role: PhD student
 
+# Order in which this author appears (e.g., 10 = PhD student, 20 = MS student, etc.)
+order: 10
+
 # Organizations/Affiliations
 organizations:
   - name: Johns Hopkins University
@@ -73,5 +76,5 @@ user_groups:
   - Graduate Students
 ---
 
-**Neri Vu** is a first-year PhD student in the Chemical and Biomolecular Engineering Department at Johns Hopkins University, being co-advised by Sang and Uthsav Chitra in the Computer Science Department. Outside of work, Neri enjoys indoor activities like pole dancing or rock climbing!
+**Neri** is a first-year PhD student in the Chemical and Biomolecular Engineering Department at Johns Hopkins University, being co-advised by Sang and Uthsav Chitra in the Computer Science Department. Outside of work, Neri enjoys indoor activities like pole dancing or rock climbing!
 

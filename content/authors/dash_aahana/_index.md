@@ -16,6 +16,9 @@ superuser: false
 # Role/position
 role: Undergraduate student
 
+# Order in which this author appears (e.g., 10 = PhD student, 20 = MS student, etc.)
+order: 11
+
 # Organizations/Affiliations
 organizations:
   - name: Johns Hopkins University

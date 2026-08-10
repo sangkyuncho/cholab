@@ -16,6 +16,9 @@ superuser: false
 # Role/position
 role: PhD student
 
+# Order in which this author appears (e.g., 10 = PhD student, 20 = MS student, etc.)
+order: 11
+
 # Organizations/Affiliations
 organizations:
   - name: Johns Hopkins University
@@ -73,4 +76,4 @@ user_groups:
   - Graduate Students
 ---
 
-**Stacia Subick** is a first year PhD student in the Department of Chemical and Biomolecular Engineering at Johns Hopkins University. She grew up in Spring City, PA and did her undergraduate at the University of Pittsburgh. She has research experience in drug delivery and immunology and is interested in pursuing projects in regenerative medicine and therapeutic development. Outside of lab, she enjoys drawing, reading, and baking.
+**Stacia** is a first year PhD student in the Department of Chemical and Biomolecular Engineering at Johns Hopkins University. She grew up in Spring City, PA and did her undergraduate at the University of Pittsburgh. She has research experience in drug delivery and immunology and is interested in pursuing projects in regenerative medicine and therapeutic development. Outside of lab, she enjoys drawing, reading, and baking.

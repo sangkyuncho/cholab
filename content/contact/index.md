@@ -31,11 +31,11 @@ sections:
     content:
       title: Join our team!
       text: |-
-        We are **actively hiring at all levels** and welcome applications from motivated postdoctoral candidates, graduate students, undergraduate research assistants, and lab managers/technicians. Please reach out to us at **scho41@jh.edu** and include your latest CV, along with a brief description of your research background and interests.
+        We are **hiring at all levels** and welcome applications from motivated postdoctoral candidates, graduate students, undergraduate research assistants, and lab managers/technicians. Please reach out to us at **scho41@jh.edu** and include your latest CV, along with a brief description of your research background and interests.
       email: scho41@jh.edu
       phone: 
       address:
-        street: Croft Hall 105, 3400 N Charles St
+        street: Croft Hall 168, 3400 N Charles St
         city: Baltimore
         region: MD
         postcode: '21231'

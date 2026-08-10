@@ -16,6 +16,9 @@ superuser: false
 # Role/position
 role: Undergraduate student
 
+# Order in which this author appears (e.g., 10 = PhD student, 20 = MS student, etc.)
+order: 12
+
 # Organizations/Affiliations
 organizations:
   - name: Johns Hopkins University
@@ -73,7 +76,7 @@ user_groups:
   - Undergraduate Students
 ---
 
-**Jared Lee** a freshman majoring in Chemical and Biomolecular Engineering at Johns Hopkins University who was born and raised in New York City. He's a member of the Immunology Club, Synthetic Biology Society, and volunteer at the University of Maryland Medical Center. 
+**Jared** is a freshman majoring in Chemical and Biomolecular Engineering at Johns Hopkins University who was born and raised in New York City. He's a member of the Immunology Club, Synthetic Biology Society, and volunteer at the University of Maryland Medical Center. 
 
 Outside of academics, Jared enjoys playing basketball, watching movies, and doing escape rooms with friends and family. Jared also creates mini-crosswords for the newsletter.
 

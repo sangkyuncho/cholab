@@ -78,5 +78,15 @@ hugo && ls -la public/media/
 
 The preview issue is a local development quirk - not a deployment problem.
 
+### Codespaces `hsi` troubleshooting notes
+If `hsi` is not available in a new Codespace terminal, the following fixes were applied:
+
+- Added `/workspaces/cholab/bin` to `PATH` in `~/.bashrc`.
+- Created `~/.bash_profile` to source `~/.bashrc` for login shells.
+- Added global symlinks for `hsi` and `hs` at `/usr/local/bin/hsi` and `/usr/local/bin/hs`.
+- Installed Hugo and Go in the Codespace environment so the site can download modules and run preview.
+
+After these changes, opening a new terminal should allow `hsi` to start the preview server automatically.
+
 ---
-*Last updated: November 13, 2025*
+*Last updated: August 10, 2026*

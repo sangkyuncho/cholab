@@ -8,7 +8,10 @@ set -euo pipefail
 #   bash scripts/serve-local.sh 127.0.0.1 1313 http://localhost:1313/ --disableLiveReload
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-HUGO_BIN="${HUGO_BIN:-/usr/local/bin/hugo}"
+HUGO_BIN="${HUGO_BIN:-$(command -v hugo 2>/dev/null || true)}"
+if [ -z "${HUGO_BIN:-}" ]; then
+  HUGO_BIN="/usr/local/bin/hugo"
+fi
 
 BIND="${1:-0.0.0.0}"
 PORT="${2:-1313}"
