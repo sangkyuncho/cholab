@@ -9,7 +9,7 @@ sections:
     content:
       slides:
       - title: Welcome
-        content: We are an multidisciplinary team of scientists & engineers interested in how our cells interact with each other and with their physical microenvironment, particularly in the context of **fibrosis**---'scarring' of tissue that contributes to a vast range of human diseases.
+        content: We are a multidisciplinary team of scientists & engineers interested in how our cells interact with each other and with their physical microenvironment, particularly in the context of **fibrosis**---'scarring' of tissue that contributes to a vast range of human diseases.
         align: left
         background:
           image:

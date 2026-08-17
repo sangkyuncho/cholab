@@ -52,7 +52,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: jlee869@jh.edu
+    link: adash4@jh.edu
   - icon: twitter
     icon_pack: fab
     link: 'https://x.com/aahanadash'
