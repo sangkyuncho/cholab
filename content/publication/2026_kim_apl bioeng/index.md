@@ -1,21 +1,17 @@
 ---
-title: 'Matrix elasticity regulates lamin-A,C phosphorylation and turnover with feedback to actomyosin'
+title: 'Cardiac mechanotransduction from development to disease'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
 # and it will be replaced with their full name and linked to their profile.
 authors:
-  - Amnon Buxboim
-  - Joe Swift
-  - Jerome Irianto
-  - Kyle Spinler
-  - PCP Dave Dingal
-  - Avathamsa Athirasala
-  - Yun-Ruei Kao
+  - Na Yeon Kim
+  - Hyojung Jo
+  - Chloe Becker
+  - Isaiah Soicher
+  - Yeqing Ni
   - admin
-  - Takamasa Harada
-  - Jae-Won Shin
-  - Dennis Discher
+  - Hyeonyu Kim
 
   
 
@@ -23,11 +19,11 @@ authors:
 author_notes:
 - 
 
-date: '2014-08-18T00:00:00Z'
-doi: '10.1016/j.cub.2014.07.001'
+date: '2026-04-01T00:00:00Z'
+doi: '10.1063/5.0320788'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2017-01-01T00:00:00Z'
+publishDate: '2026-04-01T00:00:00Z'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -35,10 +31,11 @@ publishDate: '2017-01-01T00:00:00Z'
 publication_types: ['paper']
 
 # Publication name and optional abbreviated publication name.
-publication: "<strong><em>Current Biology</em></strong>"
-publication_short: "<strong><em>Curr Biol</em></strong>"
+publication: "<strong><em>APL Bioengineering</em></strong>"
+publication_short: "<strong><em>APL Bioeng</em></strong>"
 
-abstract: Tissue microenvironments are characterized not only in terms of chemical composition but also by collective properties such as stiffness, which influences the contractility of a cell, its adherent morphology, and even differentiation. The nucleoskeletal protein lamin-A,C increases with matrix stiffness, confers nuclear mechanical properties, and influences differentiation of mesenchymal stem cells (MSCs), whereas B-type lamins remain relatively constant. Here we show in single-cell analyses that matrix stiffness couples to myosin-II activity to promote lamin-A,C dephosphorylation at Ser22, which regulates turnover, lamina physical properties, and actomyosin expression. Lamin-A,C phosphorylation is low in interphase versus dividing cells, and its levels rise with states of nuclear rounding in which myosin-II generates little to no tension. Phosphorylated lamin-A,C localizes to nucleoplasm, and phosphorylation is enriched on lamin-A,C fragments and is suppressed by a cyclin-dependent kinase (CDK) inhibitor. Lamin-A,C knockdown in primary MSCs suppresses transcripts predominantly among actomyosin genes, especially in the serum response factor (SRF) pathway. Levels of myosin-IIA thus parallel levels of lamin-A,C, with phosphosite mutants revealing a key role for phosphoregulation. In modeling the system as a parsimonious gene circuit, we show that tension-dependent stabilization of lamin-A,C and myosin-IIA can suitably couple nuclear and cell morphology downstream of matrix mechanics.
+abstract: Mechanical cues control key aspects of cardiac structure formation and function from heart development through adult life. Because the heart is a pump, forces from muscle contraction and blood flow generate normal and shear stresses that, together with matrix stiffness, regulate cell fate, growth, and homeostasis through mechanotransduction. This review describes how mechanosensors in cardiomyocytes, endothelial cells, and fibroblasts, including integrins and stretch-activated ion channels, couple mechanical stimuli to their cellular responses. We outline pathways that translate force into key phenotypes relevant to morphogenesis, homeostasis, and disease progression, with emphasis on RhoA/ROCK, calcium, and Yes-associated protein (YAP) signaling. We also explain how elevated mechanical load driven by hypertension activates hypertrophic and fibrotic remodeling of cardiac chambers, particularly through transforming growth factor-β, integrins, YAP, and calcineurin signaling. Finally, we highlight emerging roles for mechanosensitive microRNAs in coordinating proliferation, metabolism, electrophysiology, and extracellular matrix dynamics in the heart. Since most, if not all, of these pathways are interconnected, a comprehensive understanding will require high-resolution maps of cardiac mechanical environments and clear links between defined stimuli and cell-type-specific responses. These insights will advance fundamental understanding and guide the development of more effective therapeutic strategies.
+
 
 
 
