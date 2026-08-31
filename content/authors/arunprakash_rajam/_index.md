@@ -25,7 +25,9 @@ organizations:
 bio: 
 
 interests:
-  - 
+  - Cell and tissue engineering
+  - Spatial omics 
+  - Biomaterials and biophysics 
 
 education:
   courses:
@@ -36,7 +38,7 @@ education:
       institution: 
       year: 
     - course: BS, Johns Hopkins University
-      institution: Biomedical Engineering
+      institution: Biomedical Engineering, Physics
       year: (Expected 2029)
 
 # Social/Academic Networking
@@ -71,5 +73,8 @@ user_groups:
   - Undergraduate Students
 ---
 
+**Rajam** is an undergrad student from Florida majoring in Biomedical Engineering and Physics, minoring in Computer Science. She's part of the Society of Physics Students, Medical Technology Network, and Hopkins Taekwondo Club. 
+
+Outside of class, you can find her writing poetry, making origami, or crocheting a new figurine.  
 
 
