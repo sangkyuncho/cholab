@@ -57,19 +57,19 @@ sections:
                   </video>
                 </div>
                 <p class="mt-3 mb-0">
-                  Our team has extensive expertise in human induced pluripotent stem cell (iPSC)-based engineered tissues as well as several animal models. We routinely work with: (i) cells cultured on tunable biomaterials, (ii) arrays of multi-cell type cardiac organoids and spheroids, (iii) engineered heart tissue and 'heart-on-a-chip' systems, (iv) <em>ex vivo</em> chick embryonic hearts, and (v) mouse disease models. For every biological phenomenon we study, we take a <strong>systems approach</strong> to examine, engineer, characterize, manipulate, and cross-validate across multiple scales. 
+                  Our team has extensive expertise in human induced pluripotent stem cell (iPSC)-based engineered tissues as well as several animal models. We routinely work with: (i) cells cultured on tunable biomaterials, (ii) bioprinted arrays of cardiac organoids and spheroids, (iii) engineered heart tissue and 'heart-on-a-chip' systems, (iv) <em>ex vivo</em> chick embryonic hearts, and (v) mouse disease models. For every biological phenomenon we study, we take a <strong>systems approach</strong> to examine, engineer, characterize, manipulate, and cross-validate across multiple scales. 
                 </p>
               </div>
             </div>
             <!-- Col 3: IMAGE -->
             <div class="col-12 col-md-6 col-lg-4">
               <div class="d-flex flex-column h-100">
-                <h5 class="mb-2 text-muted text-sentencecase text-center" style="letter-spacing:.02em;">Bioinformatics/AI-guided Precision Medicine</h5>
+                <h5 class="mb-2 text-muted text-sentencecase text-center" style="letter-spacing:.02em;">Spatial Multiomics and AI-Guided Precision Medicine</h5>
                 <div class="ratio ratio-1x1 rounded-3 overflow-hidden">
                   <img src='{{< fileurl "figure3.jpg" >}}' alt="Multi-omics and data" class="w-100 h-100" style="object-fit: cover;">
                 </div>
                 <p class="mt-3 mb-0">
-                  We combine molecular tools with cutting-edge multi-omics (scRNA- & scATAC-seq, spatial, and proteomics) and AI/ML-based methods to enable new druggable target identification, conduct <em>in silico</em> drug screening, map protein interactomes, and perform transcription factor activity fingerprinting. We are particularly interested in applying such tools to better characterize the functional diversity and state plasticity of cardiac stromal populations across various disease states—a critical challenge for the development of <strong>precision anti-fibrotic therapies</strong>.
+                  We combine molecular tools with multi-omics (scRNA- & scATAC-seq, spatial, and proteomics) and AI/ML-based methods to enable new druggable target identification, conduct <em>in silico</em> drug screening and molecular docking simulations, map protein interactomes, and perform transcription factor activity fingerprinting. We are particularly interested in applying such tools to better characterize the functional diversity and state plasticity of cardiac stromal populations across various disease states—a critical challenge for the development of <strong>precision anti-fibrotic therapies</strong>.
                 </p>
               </div>
             </div>

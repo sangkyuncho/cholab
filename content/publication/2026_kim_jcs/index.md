@@ -1,13 +1,17 @@
 ---
-title: 'Tight coupling between nucleus and cell migration through the perinuclear actin cap'
+title: 'Cardiac mechanotransduction from development to disease'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
 # and it will be replaced with their full name and linked to their profile.
 authors:
-  - Dong-Hwee Kim
+  - Na Yeon Kim
+  - Hyojung Jo
+  - Chloe Becker
+  - Isaiah Soicher
+  - Yeqing Ni
   - admin
-  - Denis Wirtz
+  - Hyeonyu Kim
 
   
 
@@ -15,11 +19,11 @@ authors:
 author_notes:
 - 
 
-date: '2014-06-01T00:00:00Z'
-doi: '10.1242/jcs.144345'
+date: '2026-04-01T00:00:00Z'
+doi: '10.1063/5.0320788'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2017-01-01T00:00:00Z'
+publishDate: '2026-04-01T00:00:00Z'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -27,10 +31,10 @@ publishDate: '2017-01-01T00:00:00Z'
 publication_types: ['paper']
 
 # Publication name and optional abbreviated publication name.
-publication: "<strong><em>Journal of Cell Science</em></strong>"
-publication_short: "<strong><em>J Cell Sci</em></strong>"
+publication: "<strong><em>APL Bioengineering</em></strong>"
+publication_short: "<strong><em>APL Bioeng</em></strong>"
 
-abstract: Although eukaryotic cells are known to alternate between 'advancing' episodes of fast and persistent movement and 'hesitation' episodes of low speed and low persistence, the molecular mechanism that controls the dynamic changes in morphology, speed and persistence of eukaryotic migratory cells remains unclear. Here, we show that the movement of the interphase nucleus during random cell migration switches intermittently between two distinct modes - rotation and translocation - that follow with high fidelity the sequential rounded and elongated morphologies of the nucleus and cell body, respectively. Nuclear rotation and translocation mediate the stop-and-go motion of the cell through the dynamic formation and dissolution, respectively, of the contractile perinuclear actin cap, which is dynamically coupled to the nuclear lamina and the nuclear envelope through LINC complexes. A persistent cell movement and nuclear translocation driven by the actin cap are halted following the disruption of the actin cap, which in turn allows the cell to repolarize for its next persistent move owing to nuclear rotation mediated by cytoplasmic dynein light intermediate chain 2.
+abstract: Mechanical cues control key aspects of cardiac structure formation and function from heart development through adult life. Because the heart is a pump, forces from muscle contraction and blood flow generate normal and shear stresses that, together with matrix stiffness, regulate cell fate, growth, and homeostasis through mechanotransduction. This review describes how mechanosensors in cardiomyocytes, endothelial cells, and fibroblasts, including integrins and stretch-activated ion channels, couple mechanical stimuli to their cellular responses. We outline pathways that translate force into key phenotypes relevant to morphogenesis, homeostasis, and disease progression, with emphasis on RhoA/ROCK, calcium, and Yes-associated protein (YAP) signaling. We also explain how elevated mechanical load driven by hypertension activates hypertrophic and fibrotic remodeling of cardiac chambers, particularly through transforming growth factor-β, integrins, YAP, and calcineurin signaling. Finally, we highlight emerging roles for mechanosensitive microRNAs in coordinating proliferation, metabolism, electrophysiology, and extracellular matrix dynamics in the heart. Since most, if not all, of these pathways are interconnected, a comprehensive understanding will require high-resolution maps of cardiac mechanical environments and clear links between defined stimuli and cell-type-specific responses. These insights will advance fundamental understanding and guide the development of more effective therapeutic strategies.
 
 
 

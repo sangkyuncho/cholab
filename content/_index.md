@@ -56,7 +56,7 @@ sections:
     id: pubs-list
     content:
       title: "Latest Publications"
-      count: 2
+      count: 3
       filters:
         author: ""
         tag: ""
