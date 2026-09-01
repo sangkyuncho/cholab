@@ -20,6 +20,10 @@
     {{ $t := time "0001-01-01T00:00:00Z" }}
 
     {{ if eq $page.Type "publication" }}
+      {{/* If a human-readable display string is present in frontmatter, use it directly. */}}
+    {{ if $page.Params.pub_date_display }}
+        {{ $page.Params.pub_date_display }}
+    {{ else }}
       {{/* Prefer params.publishDate, then Page.PublishDate, then Page.Date, then params.date, then Lastmod.
           As a fallback, try to extract `date:` from the raw content file using readFile + replaceRE. */}}
       {{ if $page.Params.publishDate }}
@@ -45,7 +49,8 @@
         {{ end }}
       {{ end }}
       {{ $date := $t.Format $fmt }}
-    {{ else }}
+    {{ end }}
+      {{ end }}
       {{/* Non-publication pages: show lastmod if different from date, else show formatted lastmod */}}
       {{ $t = cond $page.Lastmod $page.Lastmod $t }}
       {{ $date := $t.Format (site.Params.locale.date_format) }}
