@@ -20,7 +20,8 @@
     {{ $t := time "0001-01-01T00:00:00Z" }}
 
     {{ if eq $page.Type "publication" }}
-      {{/* Prefer params.publishDate, then Page.PublishDate, then Page.Date, then params.date, then Lastmod */}}
+      {{/* Prefer params.publishDate, then Page.PublishDate, then Page.Date, then params.date, then Lastmod.
+          As a fallback, try to extract `date:` from the raw content file using readFile + replaceRE. */}}
       {{ if $page.Params.publishDate }}
         {{ $t = time $page.Params.publishDate }}
       {{ else if $page.PublishDate }}
@@ -31,6 +32,17 @@
         {{ $t = time $page.Params.date }}
       {{ else if $page.Lastmod }}
         {{ $t = $page.Lastmod }}
+      {{ else }}
+        {{/* Attempt to read the source file and extract a date: line */}}
+        {{ with $page.File.Path }}
+          {{ $raw := readFile . | default "" }}
+          {{ if ne $raw "" }}
+            {{ $rawDate := replaceRE `(?ms).*^date:\s*["']?([^"'\s]+)["']?.*` `$1` $raw }}
+            {{ if ne $rawDate $raw }}
+              {{ $t = time $rawDate }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
       {{ end }}
       {{ $date := $t.Format $fmt }}
     {{ else }}
