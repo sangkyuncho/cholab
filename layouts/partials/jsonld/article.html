@@ -1,0 +1,81 @@
+{{- $page := .page -}}
+{{- $summary := .summary -}}
+{{- $featured_image := partial "blox-core/functions/get_featured_image.html" $page -}}
+
+{{- $schema := "Article" -}}
+{{- if eq $page.Type "post" -}}
+  {{- $schema = "BlogPosting" -}}
+{{- end -}}
+
+{{- $author := partial "blox-core/functions/get_author_name" $page -}}
+{{- $publisher := site.Params.marketing.seo.org_name | default site.Title -}}
+{{- $logo_url := partial "blox-core/functions/get_logo_url" $page -}}
+
+{{- /* Determine published time robustly */ -}}
+{{- $pubRaw := "" -}}
+{{- if $page.PublishDate -}}
+  {{- $pubRaw = $page.PublishDate -}}
+{{- else if $page.Date -}}
+  {{- $pubRaw = $page.Date -}}
+{{- else if $page.Params.publishDate -}}
+  {{- $pubRaw = $page.Params.publishDate -}}
+{{- else if $page.Params.date -}}
+  {{- $pubRaw = $page.Params.date -}}
+{{- else -}}
+  {{- with $page.File.Path -}}
+    {{- $raw := readFile . | default "" -}}
+    {{- if ne $raw "" -}}
+      {{- $rawDate := replaceRE `(?ms).*^date:\s*["']?([^"'\s]+)["']?.*` `$1` $raw -}}
+      {{- if and (ne $rawDate "") (ne $rawDate $raw) -}}
+        {{- $pubRaw = $rawDate -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $pubTime := time "0001-01-01T00:00:00Z" -}}
+{{- if ne $pubRaw "" -}}
+  {{- /* Try to parse raw into time. If it's already a time, time func will handle it. */ -}}
+  {{- $maybe := time $pubRaw | default $pubTime -}}
+  {{- $pubTime = $maybe -}}
+{{- end -}}
+
+{{- $modTime := cond $page.Lastmod $page.Lastmod (time "0001-01-01T00:00:00Z") -}}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": {{ $schema }},
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ $page.Permalink }}"
+  },
+  "headline": {{ $page.Title }},
+  {{- if $featured_image }}
+  "image": [
+    "{{ $featured_image.Permalink }}"
+  ],
+  {{- end }}
+  {{- if not (eq (printf "%v" $pubTime) "0001-01-01 00:00:00 +0000 UTC") }}
+  "datePublished": "{{ $pubTime.Format "2006-01-02T15:04:05Z07:00" }}",
+  {{- end }}
+  {{- if not (eq (printf "%v" $modTime) "0001-01-01 00:00:00 +0000 UTC") }}
+  "dateModified": "{{ $modTime.Format "2006-01-02T15:04:05Z07:00" }}",
+  {{- end }}
+  {{- with $author }}
+  "author": {
+    "@type": "Person",
+    "name": {{ . }}
+  },
+  {{- end }}
+  "publisher": {
+    "@type": "Organization",
+    "name": "{{ $publisher }}",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ $logo_url }}"
+    }
+  },
+  "description": {{ $summary }}
+}
+</script>
