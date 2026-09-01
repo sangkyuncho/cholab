@@ -15,17 +15,14 @@
 
   {{ if not (in (slice "event" "page") $page.Type) | and (ne $page.Params.show_date false) }}
   <span class="article-date">
-    {{/* Determine a robust date source for publications and other pages. */}}
-    {{ $fmt := site.Params.publications.date_format | default "January, 2006" }}
-    {{ $t := time "0001-01-01T00:00:00Z" }}
-
-    {{ if eq $page.Type "publication" }}
-      {{/* If a human-readable display string is present in frontmatter, use it directly. */}}
     {{ if $page.Params.pub_date_display }}
-        {{ $page.Params.pub_date_display }}
+      {{ $page.Params.pub_date_display }}
     {{ else }}
-      {{/* Prefer params.publishDate, then Page.PublishDate, then Page.Date, then params.date, then Lastmod.
-          As a fallback, try to extract `date:` from the raw content file using readFile + replaceRE. */}}
+      {{ $isPub := eq $page.Type "publication" }}
+      {{ $fmt := cond $isPub (site.Params.publications.date_format | default "January 2006") (site.Params.locale.date_format) }}
+      {{ $t := time "0001-01-01T00:00:00Z" }}
+
+      {{/* Find a time value from several possible sources */}}
       {{ if $page.Params.publishDate }}
         {{ $t = time $page.Params.publishDate }}
       {{ else if $page.PublishDate }}
@@ -37,37 +34,31 @@
       {{ else if $page.Lastmod }}
         {{ $t = $page.Lastmod }}
       {{ else }}
-        {{/* Attempt to read the source file and extract a date: line */}}
         {{ with $page.File.Path }}
           {{ $raw := readFile . | default "" }}
           {{ if ne $raw "" }}
             {{ $rawDate := replaceRE `(?ms).*^date:\s*["']?([^"'\s]+)["']?.*` `$1` $raw }}
-            {{ if ne $rawDate $raw }}
+            {{ if and (ne $rawDate "") (ne $rawDate $raw) }}
               {{ $t = time $rawDate }}
             {{ end }}
           {{ end }}
         {{ end }}
       {{ end }}
-      {{ $date := $t.Format $fmt }}
-    {{ end }}
-      {{ end }}
-      {{/* Non-publication pages: show lastmod if different from date, else show formatted lastmod */}}
-      {{ $t = cond $page.Lastmod $page.Lastmod $t }}
-      {{ $date := $t.Format (site.Params.locale.date_format) }}
-      {{ if ne (printf "%v" $page.Params.Lastmod) (printf "%v" $page.Params.Date) }}
-        {{ i18n "last_updated" }}
-      {{ end }}
-    {{ end }}
 
-    {{/* Print the computed date. Use fallback if $date not set (zero time) */}}
-    {{ if (and (not (eq (printf "%v" $t) "0001-01-01 00:00:00 +0000 UTC")) (ne (printf "%v" $t) "")) }}
-      {{ $t.Format $fmt }}
-    {{ else }}
-      <!-- no valid date -->
+      {{ if not (eq (printf "%v" $t) "0001-01-01 00:00:00 +0000 UTC") }}
+        {{ if $isPub }}
+          {{ $t.Format $fmt }}
+        {{ else }}
+          {{ if ne (printf "%v" $page.Params.Lastmod) (printf "%v" $page.Params.Date) }}
+            {{ i18n "last_updated" }}
+          {{ else }}
+            {{ $t.Format $fmt }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
     {{ end }}
   </span>
   {{ end }}
-
   {{ if and (eq $is_list 1) (eq $page.Type "publication") }}
   <span class="middot-divider"></span>
   <span class="pub-publication">
