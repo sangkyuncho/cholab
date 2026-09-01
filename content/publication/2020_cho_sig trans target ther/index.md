@@ -19,7 +19,7 @@ date: '2020-08-12T00:00:00Z'
 doi: '10.1038/s41392-020-00270-z'
 
 # Schedule page publish date (NOT publication's date).
-
+
 pub_date_display: 'August 2020'
 
 # Publication type.

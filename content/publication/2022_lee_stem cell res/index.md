@@ -22,7 +22,7 @@ date: '2022-03-05T00:00:00Z'
 doi: '10.1016/j.scr.2021.102638'
 
 # Schedule page publish date (NOT publication's date).
-
+
 pub_date_display: 'March 2022'
 
 # Publication type.

@@ -19,7 +19,7 @@ date: '2017-11-07T00:00:00Z'
 doi: '10.1016/j.semcdb.2017.05.025'
 
 # Schedule page publish date (NOT publication's date).
-
+
 pub_date_display: 'November 2017'
 
 # Publication type.

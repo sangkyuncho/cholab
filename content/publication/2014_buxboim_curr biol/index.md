@@ -27,7 +27,7 @@ date: '2014-08-18T00:00:00Z'
 doi: '10.1016/j.cub.2014.07.001'
 
 # Schedule page publish date (NOT publication's date).
-
+
 pub_date_display: 'August 2014'
 
 # Publication type.

@@ -24,7 +24,7 @@ date: '2022-01-03T00:00:00Z'
 doi: '10.1016/j.scr.2022.102657'
 
 # Schedule page publish date (NOT publication's date).
-
+
 pub_date_display: 'January 2022'
 
 # Publication type.
