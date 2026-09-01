@@ -59,6 +59,18 @@ hs
 ./bin/hs
 ```
 
+### Codespace preview reminder (persistent)
+In this Codespace, the preview helpers are configured to stay available in new terminals. Use either of these commands from the repo root:
+
+```bash
+# Preferred: works from any new terminal in this Codespace
+hsi
+# or
+bin/hsi
+```
+
+This starts Hugo in the repo and serves the site at `http://localhost:1313/`.
+
 ### Preview with working images (recommended for Codespaces)
 Use `hsi` for accurate preview with proper image rendering:
 
