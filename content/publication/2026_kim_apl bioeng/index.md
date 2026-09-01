@@ -23,7 +23,8 @@ date: '2026-04-01T00:00:00Z'
 doi: '10.1063/5.0320788'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2026-04-01T00:00:00Z'
+
+pub_date_display: 'April 2026'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).

@@ -19,7 +19,8 @@ date: '2017-01-02T00:00:00Z'
 doi: '10.1083/jcb.201610042'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2017-01-02T00:00:00Z'
+
+pub_date_display: 'January 2017'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).

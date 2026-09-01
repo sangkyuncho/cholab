@@ -59,7 +59,8 @@ date: '2025-04-30T00:00:00Z'
 doi: '10.1038/s41586-025-08945-9'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2025-04-30T00:00:00Z'
+
+pub_date_display: 'April 2025'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).

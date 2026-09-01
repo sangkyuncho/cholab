@@ -20,7 +20,8 @@ date: '2018-12-02T00:00:00Z'
 doi: '10.1042/ETLS20180051'
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2018-12-02T00:00:00Z'
+
+pub_date_display: 'December 2018'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
