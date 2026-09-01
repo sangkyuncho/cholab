@@ -1,0 +1,92 @@
+{{ $is_list := .is_list }}
+{{ $page := .page }}
+
+<div class="article-metadata">
+
+  {{/* If `authors` is set and is not empty. */}}
+  {{ if $page.Params.authors }}
+  {{ $authorLen := len $page.Params.authors }}
+  {{ if gt $authorLen 0 }}
+  <div>
+    {{ partial "page_metadata_authors" $page }}
+  </div>
+  {{ end }}
+  {{ end }}
+
+  {{ if not (in (slice "event" "page") $page.Type) | and (ne $page.Params.show_date false) }}
+  <span class="article-date">
+    {{/* Determine a robust date source for publications and other pages. */}}
+    {{ $fmt := site.Params.publications.date_format | default "January, 2006" }}
+    {{ $t := time "0001-01-01T00:00:00Z" }}
+
+    {{ if eq $page.Type "publication" }}
+      {{/* Prefer params.publishDate, then Page.PublishDate, then Page.Date, then params.date, then Lastmod */}}
+      {{ if $page.Params.publishDate }}
+        {{ $t = time $page.Params.publishDate }}
+      {{ else if $page.PublishDate }}
+        {{ $t = $page.PublishDate }}
+      {{ else if $page.Date }}
+        {{ $t = $page.Date }}
+      {{ else if $page.Params.date }}
+        {{ $t = time $page.Params.date }}
+      {{ else if $page.Lastmod }}
+        {{ $t = $page.Lastmod }}
+      {{ end }}
+      {{ $date := $t.Format $fmt }}
+    {{ else }}
+      {{/* Non-publication pages: show lastmod if different from date, else show formatted lastmod */}}
+      {{ $t = cond $page.Lastmod $page.Lastmod $t }}
+      {{ $date := $t.Format (site.Params.locale.date_format) }}
+      {{ if ne (printf "%v" $page.Params.Lastmod) (printf "%v" $page.Params.Date) }}
+        {{ i18n "last_updated" }}
+      {{ end }}
+    {{ end }}
+
+    {{/* Print the computed date. Use fallback if $date not set (zero time) */}}
+    {{ if (and (not (eq (printf "%v" $t) "0001-01-01 00:00:00 +0000 UTC")) (ne (printf "%v" $t) "")) }}
+      {{ $t.Format $fmt }}
+    {{ else }}
+      <!-- no valid date -->
+    {{ end }}
+  </span>
+  {{ end }}
+
+  {{ if and (eq $is_list 1) (eq $page.Type "publication") }}
+  <span class="middot-divider"></span>
+  <span class="pub-publication">
+    {{ if $page.Params.publication_short }}
+      {{ $page.Params.publication_short | markdownify }}
+    {{ else if $page.Params.publication }}
+      {{ $page.Params.publication | markdownify }}
+    {{ end }}
+  </span>
+  {{ end }}
+
+  {{ if and (eq $page.Type "post") (not (or (eq site.Params.reading_time false) (eq $page.Params.reading_time false))) }}
+  <span class="middot-divider"></span>
+  <span class="article-reading-time">
+    {{ $page.ReadingTime }} {{ i18n "minute_read" }}
+  </span>
+  {{ end }}
+
+  {{/* Show Disqus comment count if enabled. */}}
+  {{ $comments_provider := trim (site.Params.features.comment.provider | lower) " " }}
+  {{ $commentable_page := $page.Params.commentable }}
+  {{ if (eq $comments_provider "disqus") | and (site.Params.features.comment.disqus.show_count | default true) | and $commentable_page }}
+    <span class="middot-divider"></span>
+    <a href="{{ $page.RelPermalink }}#disqus_thread"><!-- Count will be inserted here --></a>
+  {{ end}}
+
+  {{ $taxonomy := "categories" }}
+  {{ if $page.Param $taxonomy }}
+  <span class="middot-divider"></span>
+  <span class="article-categories">
+    <i class="fas fa-folder mr-1"></i>
+    {{- range $index, $value := ($page.GetTerms $taxonomy) -}}
+      {{- if gt $index 0 }}, {{ end -}}
+      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+    {{- end -}}
+  </span>
+  {{ end }}
+
+</div>
