@@ -1,6 +1,6 @@
 # Cho Lab Website Repository Audit
 
-**Audit date:** August 10, 2026  
+**Audit date:** September 2, 2026
 **Repository:** `sangkyuncho/cholab`  
 **Branch inspected:** `main`  
 **Audit scope:** Repository structure, Hugo Blox architecture, content organization, media, local preview tooling, generated output, and deployment configuration.
@@ -15,7 +15,17 @@ The site's architectural foundation is sound. Hugo successfully builds the repos
 
 Other important follow-up work includes consolidating two competing GitHub Pages workflows, fixing malformed social and subpath links, removing inherited starter/demo content, and standardizing the Hugo version used locally and in CI.
 
-No source files were changed during the original inspection. The only subsequent change is this audit document.
+The September 2 follow-up confirmed that the repository-backed Codespace
+configuration now persists the `hsi` command, forwards port 1313, and requests
+public visibility. A preview formatting issue was traced to
+`scripts/serve-local-with-images.sh`: using `--baseURL "/"` still allowed Hugo
+to emit `/cholab/` asset paths in this setup. The helper now uses the explicit
+local base URL `http://localhost:1313/` (with the selected port substituted),
+so forwarded root previews load their CSS, JavaScript, and media correctly.
+
+The worktree also contains user changes to one publication and an untracked
+citation view override; these were intentionally not altered during this
+audit.
 
 ## Repository inventory
 

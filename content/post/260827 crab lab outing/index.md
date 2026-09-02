@@ -1,5 +1,5 @@
 ---
-title: Crabs with the Lab!
+title: Crabs with the Lab
 date: 2026-08-27
 image:
   focal_point: 'top'

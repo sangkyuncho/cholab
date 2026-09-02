@@ -1,7 +1,18 @@
 {
   "name": "cholab-codespace",
   "forwardPorts": [1313],
-  "postStartCommand": "echo 'Devcontainer ready — port 1313 forwarded'",
+  "portsAttributes": {
+    "1313": {
+      "label": "Hugo preview",
+      "onAutoForward": "notify",
+      "visibility": "public"
+    }
+  },
+  "remoteEnv": {
+    "PATH": "/workspaces/cholab/bin:${containerEnv:PATH}"
+  },
+  "postCreateCommand": "printf '%s\\n' '' 'Cho Lab preview reminder:' '  Start the site with: hsi (or bin/hsi)' '  Open the forwarded port 1313 from the Ports panel.' '  If the preview returns 404, confirm port 1313 visibility is Public.'",
+  "postStartCommand": "printf '%s\\n' '' 'Cho Lab preview reminder:' '  Start the site with: hsi (or bin/hsi)' '  Open the forwarded port 1313 from the Ports panel.' '  If the preview returns 404, confirm port 1313 visibility is Public.'",
   "customizations": {
     "vscode": {
       "settings": {},

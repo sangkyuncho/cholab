@@ -79,14 +79,28 @@ hugo && ls -la public/media/
 The preview issue is a local development quirk - not a deployment problem.
 
 ### Codespaces `hsi` troubleshooting notes
-If `hsi` is not available in a new Codespace terminal, the following fixes were applied:
+The repository's `.devcontainer/devcontainer.json` adds `/workspaces/cholab/bin` to
+the Codespace terminal `PATH`, forwards port 1313, and marks it public. After
+rebuilding the container, opening a new terminal should allow `hsi` to start the
+preview server. `bin/hsi` remains the reliable fallback when working from the
+repository root.
 
-- Added `/workspaces/cholab/bin` to `PATH` in `~/.bashrc`.
-- Created `~/.bash_profile` to source `~/.bashrc` for login shells.
-- Added global symlinks for `hsi` and `hs` at `/usr/local/bin/hsi` and `/usr/local/bin/hs`.
-- Installed Hugo and Go in the Codespace environment so the site can download modules and run preview.
+The container prints this reminder after it is created or rebuilt and whenever
+it starts or restarts. It reminds you to use `hsi` (or `bin/hsi`) and to check
+that port 1313 is Public in the Ports panel if the preview displays a 404.
 
-After these changes, opening a new terminal should allow `hsi` to start the preview server automatically.
+### Preview appears unformatted
+If the page loads but has no styling or images, stop any existing Hugo process
+and restart it with `bin/hsi`. The helper uses the root-relative `/` base URL so CSS, JavaScript, and media
+resolve at the root of both localhost and the Codespaces-forwarded preview.
+Opening an older preview URL can
+still show stale HTML; use the **Open in Browser** action for the active port
+from the Ports panel and refresh the page.
+
+The `visibility: public` setting in `.devcontainer/devcontainer.json` applies
+when the port is auto-forwarded, but Codespaces can retain an existing port's
+visibility. If it changes back to Private, set port 1313 to Public in the Ports
+panel; this is a Codespaces setting rather than a Hugo setting.
 
 ---
-*Last updated: August 10, 2026*
+*Last updated: September 2, 2026*

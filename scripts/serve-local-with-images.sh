@@ -28,5 +28,6 @@ echo ""
 echo "Access at: http://localhost:${PORT}/ (Codespaces will forward this URL)"
 echo ""
 
-# Use a hybrid approach: serve at root but with appendPort=false to avoid issues
+# Use a root-relative base URL so assets work both from localhost and from a
+# forwarded Codespaces preview host.
 exec "${HUGO_BIN}" server -s "${ROOT_DIR}" --bind "${BIND}" --port "${PORT}" --appendPort=false --baseURL "/" "$@"
