@@ -1,0 +1,11 @@
+{
+  "name": "cholab-codespace",
+  "forwardPorts": [1313],
+  "postStartCommand": "echo 'Devcontainer ready — port 1313 forwarded'",
+  "customizations": {
+    "vscode": {
+      "settings": {},
+      "extensions": []
+    }
+  }
+}
