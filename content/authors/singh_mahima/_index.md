@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Undergraduate student
+role: BS/MSE student
 
 # Order in which this author appears (e.g., 10 = PhD student, 20 = MS student, etc.)
 order: 20
@@ -28,7 +28,9 @@ organizations:
 bio: 
 
 interests:
-  - 
+  - Cell & tissue engineering
+  - Oncology
+  - Biotech strategy consulting
 
 education:
   courses:
@@ -38,8 +40,8 @@ education:
     - course: 
       institution: 
       year: 
-    - course: BS/MS, Johns Hopkins University
-      institution: Chemical and Biomolecular Engineering
+    - course: BS/MSE, Johns Hopkins University
+      institution: Chemical & Biomolecular Engineering
       year: (Expected 2027)
 
 # Social/Academic Networking
@@ -52,13 +54,13 @@ social:
     link: msingh51@jh.edu
   - icon: twitter
     icon_pack: fab
-    link: ''
+    link: 'https://x.com/mahima_s1ngh'
   - icon: google-scholar
     icon_pack: ai
     link: 
   - icon: linkedin
     icon_pack: fab
-    link: 
+    link: 'https://www.linkedin.com/in/mahima-k-singh'
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 # - icon: cv
@@ -74,3 +76,6 @@ user_groups:
   - Graduate Students
 ---
 
+**Mahima** is a fourth-year undergraduate studying Chemical and Biomolecular Engineering from Austin, TX. On campus, she is involved in Alpha Kappa Psi professional business fraternity, Cobalt Consulting Group, and JHU Zinda. 
+
+Aside from academics, Mahima enjoys playing tennis, hiking, and cooking!
