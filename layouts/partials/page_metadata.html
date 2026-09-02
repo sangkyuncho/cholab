@@ -15,50 +15,18 @@
 
   {{ if not (in (slice "event" "page") $page.Type) | and (ne $page.Params.show_date false) }}
   <span class="article-date">
-    {{ if $page.Params.pub_date_display }}
-      {{ $page.Params.pub_date_display }}
+    {{ $date := $page.Lastmod | time.Format site.Params.locale.date_format }}
+    {{ if eq $page.Type "publication" }}
+      {{ $date = $page.Date | time.Format (site.Params.publications.date_format | default "January, 2006") }}
     {{ else }}
-      {{ $isPub := eq $page.Type "publication" }}
-      {{ $fmt := cond $isPub (site.Params.publications.date_format | default "January 2006") (site.Params.locale.date_format) }}
-      {{ $t := time "0001-01-01T00:00:00Z" }}
-
-      {{/* Find a time value from several possible sources */}}
-      {{ if $page.Params.publishDate }}
-        {{ $t = time $page.Params.publishDate }}
-      {{ else if $page.PublishDate }}
-        {{ $t = $page.PublishDate }}
-      {{ else if $page.Date }}
-        {{ $t = $page.Date }}
-      {{ else if $page.Params.date }}
-        {{ $t = time $page.Params.date }}
-      {{ else if $page.Lastmod }}
-        {{ $t = $page.Lastmod }}
-      {{ else }}
-        {{ with $page.File.Path }}
-          {{ $raw := readFile . | default "" }}
-          {{ if ne $raw "" }}
-            {{ $rawDate := replaceRE `(?ms).*^date:\s*["']?([^"'\s]+)["']?.*` `$1` $raw }}
-            {{ if and (ne $rawDate "") (ne $rawDate $raw) }}
-              {{ $t = time $rawDate }}
-            {{ end }}
-          {{ end }}
-        {{ end }}
-      {{ end }}
-
-      {{ if not (eq (printf "%v" $t) "0001-01-01 00:00:00 +0000 UTC") }}
-        {{ if $isPub }}
-          {{ $t.Format $fmt }}
-        {{ else }}
-          {{ if ne (printf "%v" $page.Params.Lastmod) (printf "%v" $page.Params.Date) }}
-            {{ i18n "last_updated" }}
-          {{ else }}
-            {{ $t.Format $fmt }}
-          {{ end }}
-        {{ end }}
+      {{ if ne $page.Params.Lastmod $page.Params.Date }}
+          {{ i18n "last_updated" }}
       {{ end }}
     {{ end }}
+    {{ $date }}
   </span>
   {{ end }}
+
   {{ if and (eq $is_list 1) (eq $page.Type "publication") }}
   <span class="middot-divider"></span>
   <span class="pub-publication">
