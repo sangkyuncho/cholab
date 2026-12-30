@@ -16,12 +16,12 @@ The site's architectural foundation is sound. Hugo successfully builds the repos
 Other important follow-up work includes consolidating two competing GitHub Pages workflows, fixing malformed social and subpath links, removing inherited starter/demo content, and standardizing the Hugo version used locally and in CI.
 
 The September 2 follow-up confirmed that the repository-backed Codespace
-configuration now persists the `hsi` command, forwards port 1313, and requests
-public visibility. A preview formatting issue was traced to
-`scripts/serve-local-with-images.sh`: using `--baseURL "/"` still allowed Hugo
-to emit `/cholab/` asset paths in this setup. The helper now uses the explicit
-local base URL `http://localhost:1313/` (with the selected port substituted),
-so forwarded root previews load their CSS, JavaScript, and media correctly.
+configuration persists the `hsi` command, forwards port 1313, and requests
+public visibility. The current `scripts/serve-local-with-images.sh` uses
+`--baseURL "/"` with `--appendPort=false`; this produces root-relative asset
+paths suitable for the Codespaces forwarded preview. The server must also be
+running and bound to `0.0.0.0`; port forwarding and Public visibility alone do
+not start Hugo.
 
 The worktree also contains user changes to one publication and an untracked
 citation view override; these were intentionally not altered during this

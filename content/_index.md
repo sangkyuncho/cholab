@@ -75,7 +75,7 @@ sections:
     id: news-list
     content:
       title: "Latest News"
-      count: 2
+      count: 3
       filters:
         author: ""
         category: ""

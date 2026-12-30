@@ -17,7 +17,7 @@ superuser: false
 role: PhD student
 
 # Order in which this author appears (e.g., 10 = PhD student, 20 = MS student, etc.)
-order: 10
+order: 12
 
 # Organizations/Affiliations
 organizations:

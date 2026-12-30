@@ -16,7 +16,8 @@ superuser: false
 # Role/position
 role: PhD student
 
-
+# Order within the Graduate Students group
+order: 10
 
 # Organizations/Affiliations
 organizations:

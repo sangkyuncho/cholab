@@ -37,7 +37,7 @@ hsi
 ./bin/hsi
 ```
 
-This serves at the root URL with proper image handling, optimized for Codespaces port forwarding.
+This serves at the root URL with proper image handling, optimized for Codespaces port forwarding. The helper uses `--baseURL "/"`, binds to `0.0.0.0`, and serves port `1313` by default.
 
 #### Option 2: Manual Hugo Command (if needed)
 ```bash
@@ -89,6 +89,15 @@ The container prints this reminder after it is created or rebuilt and whenever
 it starts or restarts. It reminds you to use `hsi` (or `bin/hsi`) and to check
 that port 1313 is Public in the Ports panel if the preview displays a 404.
 
+### Browser reports HTTP 502
+An HTTP 502 means the Codespaces forwarded URL cannot connect to a Hugo server. Start the server from the repository root and leave its terminal running:
+
+```bash
+bin/hsi
+```
+
+Wait for `Web Server is available at / (bind address 0.0.0.0)`, then open forwarded port `1313` from the Ports panel. If Hugo exits before that message, use the error printed in the terminal to diagnose the build or Hugo installation. If Hugo is serving locally but the forwarded URL still fails, confirm port `1313` is forwarded and Public, and open the active port's URL from the Ports panel. Port visibility does not start Hugo; both the server process and port forwarding must be active.
+
 ### Preview appears unformatted
 If the page loads but has no styling or images, stop any existing Hugo process
 and restart it with `bin/hsi`. The helper uses the root-relative `/` base URL so CSS, JavaScript, and media
@@ -103,4 +112,4 @@ visibility. If it changes back to Private, set port 1313 to Public in the Ports
 panel; this is a Codespaces setting rather than a Hugo setting.
 
 ---
-*Last updated: September 2, 2026*
+*Last updated: December 29, 2026*

@@ -116,6 +116,18 @@ To view the site from your browser:
 3. You should now see your site with all images, videos, and widgets loading correctly.
 
 **Note:** Images and widgets may not load if you manually navigate to `http://localhost:1313` in your browser from the host machine, because the forwarded Codespaces URL is different. Always use the Ports tab to open the preview.
+
+### If the preview returns HTTP 502
+
+A 502 means the forwarded port cannot reach a running Hugo server. From the repository root, start the Codespaces preview and leave that terminal running:
+
+```bash
+bin/hsi
+```
+
+Wait for Hugo to finish building and print `Web Server is available at / (bind address 0.0.0.0)`. Then open port `1313` from the VS Code **Ports** tab. If the browser still shows an error, confirm port `1313` is forwarded and set to **Public**, then use **Open in Browser** for that port. The preview stops when its Hugo process is stopped or its terminal session ends.
+
+If `hsi` is not recognized in a new terminal, run `bin/hsi` from the repository root. Do not install another Hugo version if `bin/hsi` already starts and builds the site successfully.
 # [Hugo Research Group Theme](https://github.com/wowchemy/starter-hugo-research-group)
 
 [![Screenshot](preview.png)](https://hugoblox.com/hugo-themes/)
